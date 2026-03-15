@@ -58,8 +58,8 @@ if you have such opportunities, and want contributors. you can connect with me. 
 ---
 
 ## Connect
-Email: aadarshmandal9354@gmail.com
-LinkedIn: linkedin.com/in/aadarsh-mandal-326853281/
-GitHub: github.com/codedby-aadarsh
+* Email: aadarshmandal9354@gmail.com
+* LinkedIn: linkedin.com/in/aadarsh-mandal-326853281/
+* GitHub: github.com/codedby-aadarsh
 
 I am always open to learning, collaboration, and discussions around Linux systems, embedded development, and low-level programming.
