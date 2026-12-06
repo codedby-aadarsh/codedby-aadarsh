@@ -24,5 +24,5 @@ Linux kernel patch accepted upstream (cleanup level). Next goal is a code fix, s
 
 ## Connect
 - Email: aadarshmandal9354@gmail.com
-- LinkedIn: linkedin.com/in/aadarsh-mandal-326853281
+- LinkedIn: linkedin.com/in/aadarsh-mandal
 - GitHub: github.com/codedby-aadarsh
