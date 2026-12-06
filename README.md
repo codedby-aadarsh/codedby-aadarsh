@@ -1,65 +1,28 @@
 # Aadarsh Mandal
+**Embedded Linux / Firmware Engineer | C | Linux Device Drivers | ARM**
 
-Embedded Software | Embedded Linux | Systems Programming
+Embedded Software Developer at DBS Security Systems, working on an ARM camera SoC running Buildroot-based Embedded Linux. I'm the sole embedded developer on the product, owning the C CGI backend, ONVIF, web server integration and on-target debugging end to end. Outside work, I build Linux drivers and bring up real hardware to learn the layers my job doesn't expose.
 
-Final-year Electronics Engineering student working as an Embedded Software Intern on an ARM-based camera SoC running Embedded Linux. My current work focuses on integrating system services, developing CGI-based functionality for device configuration, and understanding how different layers of an embedded Linux system interact.
+## What I've built
+- **Secure wireless firmware upgrade:** C CGI flow with version checks on client and server, tmpfs staging, and a detached updater that rejects broken signatures, with no SD card needed
+- **MJPEG live-view pipeline:** camera frames redirected to tmpfs and served as multipart HTTP through CGI, with no third-party libraries
+- **ONVIF and device services:** time sync using NVR timezone offsets, password change over IPC, DHCP-failure fallback to a fixed IP, ISP presets
+- **Root-cause analysis on night-time shutdowns:** traced them to IR LED heat reaching the 120°C safety limit, and a lower-power LED brought temperatures down to 80-90°C
+- **devmon:** Linux character driver with ioctl, procfs and mutex-protected state
+- **BMP280 I2C client driver** on Raspberry Pi 4B, running on a custom Buildroot image
 
-I am particularly interested in low-level systems development and enjoy exploring how software interacts with hardware in embedded environments.
+## Tech
+C · Linux Device Drivers · Embedded Linux · Buildroot · Crosstool-NG · lighttpd · CGI · ONVIF · I2C · UART · IPC · pthreads · GDB/gdbserver · Git · Make · QEMU
 
----
+## Currently working on
+- Device Tree overlay for the BMP280 driver
+- A write-up series on writing my first Linux I2C driver
+- SPI, then OS internals
 
-## What I'm Currently Working On
-
-* Developing **CGI-based backend functionality** for device configuration interfaces
-* Integrating **lighttpd web server** in an embedded Linux environment
-* Working with **cross-compilation toolchains**
-* Building firmware using **embedded Linux build systems**
-* Debugging issues across **kernel and userspace layers**
-* Understanding system behavior on **ARM-based SoC platforms**
-
----
-
-## Technical Interests
-
-* Embedded Linux
-* Linux Kernel
-* Device Driver Development
-* Systems Programming
-* ARM SoC Architecture
-* Operating Systems Internals
-
----
-
-## Currently Learning
-
-I am actively developing deeper understanding in:
-
-* Linux system internals
-* POSIX system programming
-* Operating systems concepts
-* Linux kernel architecture
-* Low-level debugging and system analysis
-
-Much of my current learning is guided by studying systems programming resources and experimenting with embedded Linux environments.
-
----
-
-## Open Source
-
-I am interested in contributing to open-source projects related to:
-
-* Embedded Linux
-* Linux kernel
-* Systems programming tools
-* Low-level Linux infrastructure
-
-if you have such opportunities, and want contributors. you can connect with me. I would love to explore those opportunites , learn new skills and upskill myself.
-
----
+## Open source
+Linux kernel patch accepted upstream (cleanup level). Next goal is a code fix, starting with checkpatch/sparse findings and the I2C subsystem.
 
 ## Connect
-* Email: aadarshmandal9354@gmail.com
-* LinkedIn: linkedin.com/in/aadarsh-mandal-326853281/
-* GitHub: github.com/codedby-aadarsh
-
-I am always open to learning, collaboration, and discussions around Linux systems, embedded development, and low-level programming.
+- Email: aadarshmandal9354@gmail.com
+- LinkedIn: linkedin.com/in/aadarsh-mandal-326853281
+- GitHub: github.com/codedby-aadarsh
