@@ -1,5 +1,5 @@
 # Aadarsh Mandal
-**Embedded Linux / Firmware Engineer | C | Linux Device Drivers | ARM**
+**Embedded Linux | C | Linux Device Drivers | ARM Camera SoC**
 
 Embedded Software Developer at DBS Security Systems, working on an ARM camera SoC running Buildroot-based Embedded Linux. I'm the sole embedded developer on the product, owning the C CGI backend, ONVIF, web server integration and on-target debugging end to end. Outside work, I build Linux drivers and bring up real hardware to learn the layers my job doesn't expose.
 
